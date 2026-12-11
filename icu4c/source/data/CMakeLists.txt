@@ -11,7 +11,8 @@ target_include_directories(genccode PRIVATE ../tools/toolutil/)
 target_link_libraries(genccode PRIVATE icuuc icustubdata)
 target_compile_definitions(genccode PRIVATE U_TOOLUTIL_IMPLEMENTATION)
 
-# Update from icu4c-79.1-data-bin-l.zip at https://github.com/unicode-org/icu/releases/
+# Trimmed package built from this repository with build-dat.sh (filter:
+# dat-filter.json): transliteration rules, likely subtags, normalization.
 set(ICU_DATA_FILE "${CMAKE_CURRENT_SOURCE_DIR}/in/icudt79l.dat")
 set(ICU_DATA_C "${CMAKE_CURRENT_BINARY_DIR}/icudt79l_dat.c")
 
@@ -22,7 +23,7 @@ add_custom_command(
         -d "${CMAKE_CURRENT_BINARY_DIR}"
         -f icudt79l_dat
         "${CMAKE_CURRENT_SOURCE_DIR}/in/icudt79l.dat"
-    DEPENDS genccode
+    DEPENDS genccode "${ICU_DATA_FILE}"
     VERBATIM
 )
 

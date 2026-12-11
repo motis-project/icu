@@ -1,0 +1,36 @@
+# © 2016 and later: Unicode, Inc. and others.
+# License & terms of use: http://www.unicode.org/copyright.html
+#
+# File: uk_uk_Latn_National.txt
+#
+########################################################################
+# Ukrainian National System (Resolution of the Cabinet of Ministers of
+# Ukraine No. 55 of 27 January 2010), used on road signs, station signs
+# and in passports, e.g. Київ -> Kyiv, Львів -> Lviv, Запоріжжя ->
+# Zaporizhzhia, Згурівка -> Zghurivka.
+#
+# - Є Ї Й Ю Я: Ye Yi Y Yu Ya at the start of a word, Ie I I Iu Ia elsewhere
+# - Ь and apostrophes are dropped, зг -> zgh (vs. zh for ж)
+########################################################################
+$wb = [^[:L:][:M:]'’ʼ] ;
+:: NFC ;
+['’ʼ] → ;
+Ь → ; ь → ;
+ЗГ → ZGH ; Зг → Zgh ; зг → zgh ;
+$wb { Є → Ye ; ^ { Є → Ye ; Є → Ie ;
+$wb { є → ye ; ^ { є → ye ; є → ie ;
+$wb { Ї → Yi ; ^ { Ї → Yi ; Ї → I ;
+$wb { ї → yi ; ^ { ї → yi ; ї → i ;
+$wb { Й → Y ; ^ { Й → Y ; Й → I ;
+$wb { й → y ; ^ { й → y ; й → i ;
+$wb { Ю → Yu ; ^ { Ю → Yu ; Ю → Iu ;
+$wb { ю → yu ; ^ { ю → yu ; ю → iu ;
+$wb { Я → Ya ; ^ { Я → Ya ; Я → Ia ;
+$wb { я → ya ; ^ { я → ya ; я → ia ;
+А → A ; а → a ; Б → B ; б → b ; В → V ; в → v ; Г → H ; г → h ;
+Ґ → G ; ґ → g ; Д → D ; д → d ; Е → E ; е → e ; Ж → Zh ; ж → zh ;
+З → Z ; з → z ; И → Y ; и → y ; І → I ; і → i ; К → K ; к → k ;
+Л → L ; л → l ; М → M ; м → m ; Н → N ; н → n ; О → O ; о → o ;
+П → P ; п → p ; Р → R ; р → r ; С → S ; с → s ; Т → T ; т → t ;
+У → U ; у → u ; Ф → F ; ф → f ; Х → Kh ; х → kh ; Ц → Ts ; ц → ts ;
+Ч → Ch ; ч → ch ; Ш → Sh ; ш → sh ; Щ → Shch ; щ → shch ;

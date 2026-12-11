@@ -4287,6 +4287,76 @@ root:table(nofallback){
                 resource:process(transliterator){"zu_zu_FONIPA.txt"}
             }
         }
+        // Additions: national romanization systems and per-language defaults (<lang>-Latn)
+        bg-bg_Latn/National{
+            file{
+                direction{"FORWARD"}
+                resource:process(transliterator){"bg_bg_Latn_National.txt"}
+            }
+        }
+        ko-ko_Latn/RR{
+            file{
+                direction{"FORWARD"}
+                resource:process(transliterator){"ko_ko_Latn_RR.txt"}
+            }
+        }
+        uk-uk_Latn/National{
+            file{
+                direction{"FORWARD"}
+                resource:process(transliterator){"uk_uk_Latn_National.txt"}
+            }
+        }
+        ja_Hrkt-ja_Latn/Hepburn{
+            file{
+                direction{"FORWARD"}
+                resource:process(transliterator){"ja_Hrkt_ja_Latn_Hepburn.txt"}
+            }
+        }
+        am-Latn{
+            alias{"am-am_Latn/BGN"}
+        }
+        be-Latn{
+            alias{"be-be_Latn/BGN"}
+        }
+        bg-Latn{
+            alias{"bg-bg_Latn/National"}
+        }
+        el-Latn{
+            alias{"el-el_Latn/BGN"}
+        }
+        hy-Latn{
+            alias{"hy-hy_Latn/BGN"}
+        }
+        ja-Latn{
+            alias{"ja_Hrkt-ja_Latn/Hepburn"}
+        }
+        ka-Latn{
+            alias{"ka-ka_Latn/BGN; [:Lowercase_Letter:] Any-Title"}
+        }
+        kk-Latn{
+            alias{"kk-kk_Latn/BGN"}
+        }
+        ko-Latn{
+            alias{"ko-ko_Latn/RR"}
+        }
+        ky-Latn{
+            alias{"ky-ky_Latn/BGN"}
+        }
+        mk-Latn{
+            alias{"mk-mk_Latn/BGN"}
+        }
+        mn-Latn{
+            alias{"mn-mn_Latn/MNS"}
+        }
+        ru-Latn{
+            alias{"ru-ru_Latn/BGN"}
+        }
+        sr-Latn{
+            alias{"sr-sr_Latn/BGN"}
+        }
+        uk-Latn{
+            alias{"uk-uk_Latn/National"}
+        }
     }
     TransliterateLATIN{
         "",

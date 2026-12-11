@@ -1,0 +1,19 @@
+# © 2016 and later: Unicode, Inc. and others.
+# License & terms of use: http://www.unicode.org/copyright.html
+#
+# File: ja_Hrkt_ja_Latn_Hepburn.txt
+#
+########################################################################
+# Kana (hiragana, katakana) to Hepburn as commonly used on signs: no long
+# vowel marks (とうきょう -> Tokyo), n -> m before b and p (さんばし ->
+# Sambashi), words capitalized (capitals already present are kept: JR),
+# ・ -> space.
+# Kanji are not covered: their readings depend on the context.
+########################################################################
+・ → ' ' ;
+:: Hiragana-Latin ;
+:: Katakana-Latin ;
+ā → a ; ī → i ; ū → u ; ē → e ; ō → o ;
+ou → o ; oo → o ; uu → u ;
+n } [bp] → m ;
+:: [[:Lowercase_Letter:]['’]] Any-Title ;
