@@ -12,3 +12,8 @@ endif()
 
 target_compile_definitions(icuuc PRIVATE U_COMMON_IMPLEMENTATION)
 target_compile_definitions(icuuc PUBLIC U_STATIC_IMPLEMENTATION)
+
+# ICU enables internal self-checks (U_DEBUG) whenever _DEBUG is defined
+# (MSVC Debug). Some of them read data that is not part of the trimmed data
+# package (e.g. supplementalData/idValidity in LikelySubtags) and crash.
+target_compile_definitions(icuuc PUBLIC U_DEBUG=0)
